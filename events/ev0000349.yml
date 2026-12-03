@@ -1,5 +1,81 @@
 # Film Independent Spirit Awards
-'2026':  # https://www.imdb.com/event/ev0000349/2026/1/
+'2027':  # https://www.imdb.com/event/ev0000349/2027/1/
+  independent spirit award:
+    best breakthrough performance:
+      nominee: [tt27706593, tt32321285, tt34379307, tt35856037, tt38058097]
+      winner: []
+    best breakthrough performance in a new scripted series:
+      nominee: [tt15232564, tt21066182, tt27557666, tt36303968]
+      winner: []
+    best cinematography:
+      nominee: [tt26657236, tt27706593, tt35298123, tt35856037, tt38058097]
+      winner: []
+    best director:
+      nominee: [tt14173636, tt27541205, tt32321285, tt35298123, tt35856037]
+      winner: []
+    best documentary:
+      nominee: [tt36591452, tt39150043, tt39163347, tt44766123, tt45368240]
+      winner: []
+    best editing:
+      nominee: [tt27672817, tt27706593, tt35856037, tt36789083, tt39373342]
+      winner: []
+    best ensemble cast in a new scripted series:
+      nominee: [tt33081352]
+      winner: [tt33081352]
+    best feature:
+      nominee: [tt14173636, tt27541205, tt32321285, tt35856037, tt38058097]
+      winner: []
+    best first feature:
+      nominee: [tt27672817, tt34379307, tt35504660, tt36789083, tt37675037]
+      winner: []
+    best first screenplay:
+      nominee: [tt34379307, tt35442423, tt35504660, tt36789083, tt37287335]
+      winner: []
+    best international film:
+      nominee: [tt33335610, tt35410859, tt35638092, tt36834996, tt41592057]
+      winner: []
+    best lead performance:
+      nominee: [tt27541205, tt32298494, tt34385184, tt34718200, tt34916741, tt35504660, tt35856037, tt36482679, tt36981462, tt37287335]
+      winner: []
+    best lead performance in a new scripted series:
+      nominee: [tt21066182, tt21097264, tt30895499, tt32252887, tt35618070, tt35728748, tt35946742, tt36210894, tt36303968, tt37022512]
+      winner: []
+    best new non-scripted or documentary series:
+      nominee: [tt28311290, tt36592723, tt39163341, tt39656291, tt46660616]
+      winner: []
+    best new scripted series:
+      nominee: [tt21066182, tt21097264, tt32252887, tt35728748, tt36303968]
+      winner: []
+    best screenplay:
+      nominee: [tt13652154, tt27541205, tt29611136, tt32321285, tt34718200]
+      winner: []
+    best supporting performance:
+      nominee: [tt13652154, tt14173636, tt27541205, tt32321285, tt34206385, tt34915693, tt35856037, tt36789083, tt39151344]
+      winner: []
+    best supporting performance in a new scripted series:
+      nominee: [tt21097264, tt22202452, tt26545992, tt32252887, tt33332385, tt36153709, tt36303968]
+      winner: []
+  john cassavetes award:
+    john cassavetes award:
+      nominee: [tt32765596, tt33562917, tt34915693, tt38980819, tt39151344]
+      winner: []
+  robert altman award:
+    robert altman award:
+      nominee: [tt30827810]
+      winner: [tt30827810]
+  truer than fiction award:
+    truer than fiction award:
+      nominee: [tt38468616, tt39149951, tt39150095]
+      winner: []
+  someone to watch award:
+    someone to watch award:
+      nominee: [tt12785062, tt32150360, tt34916741]
+      winner: []
+  robert redford environmental vision award:
+    robert redford environmental vision award:
+      nominee: [tt27811632]
+      winner: []
+'2026': # https://www.imdb.com/event/ev0000349/2026/1/
   independent spirit award:
     best breakthrough performance:
       nominee: [tt21349688, tt32221196, tt32261856, tt32792934, tt35520290]
