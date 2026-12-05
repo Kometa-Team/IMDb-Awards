@@ -1173,111 +1173,111 @@ ev0000123: # BAFTA Awards (https://www.imdb.com/event/ev0000123)
   - writer, drama # 5 Events: 2022-2026
   - xbox # 2 Events: 2004-2005
 ev0000133: # Critics Choice Awards (https://www.imdb.com/event/ev0000133)
-  years: ['2026', '2025', '2024', '2023', '2022', '2021', '2020', '2019', '2018', 2016-2, '2016', '2015', '2014', '2013', '2012', '2011', '2010', '2009', '2008', '2007', '2006', '2005', '2004', '2003',
-    '2002', '2001', '2000', '1999', '1998', '1997', '1996']
+  years: ['2027', '2026', '2025', '2024', '2023', '2022', '2021', '2020', '2019', '2018', 2016-2, '2016', '2015', '2014', '2013', '2012', '2011', '2010', '2009', '2008', '2007', '2006', '2005', '2004',
+    '2003', '2002', '2001', '2000', '1999', '1998', '1997', '1996']
   awards:  # Award Options: Critics Choice Awards
   - alan j. pakula award # 1 Event: 2001
-  - critics choice award # 31 Events: 1996-2026
+  - critics choice award # 32 Events: 1996-2027
   - critics' choice mvp award # 1 Event: 2015
   - freedom award # 2 Events: 2003, 2006
   categories: # Category Options: Critics Choice Awards
   - alan j. pakula award # 1 Event: 2001
   - best acting ensemble # 24 Events: 2002-2025
   - best action movie # 12 Events: 2009-2020
-  - best actor # 31 Events: 1996-2026
+  - best actor # 32 Events: 1996-2027
   - best actor in a comedy # 6 Events: 2013-2014, 2016-2019
   - best actor in a comedy movie # 1 Event: 2015
-  - best actor in a comedy series # 9 Events: 2018-2026
-  - best actor in a drama series # 9 Events: 2018-2026
+  - best actor in a comedy series # 10 Events: 2018-2027
+  - best actor in a drama series # 10 Events: 2018-2027
   - best actor in a limited series or a movie made for television # 1 Event: 2021
-  - best actor in a limited series or movie made for television # 6 Events: 2020, 2022-2026
+  - best actor in a limited series or movie made for television # 7 Events: 2020, 2022-2027
   - best actor in a movie made for television or limited series # 2 Events: 2018-2019
   - best actor in a picture made for television # 1 Event: 2002
   - best actor in an action movie # 5 Events: 2013-2016-2
-  - best actress # 31 Events: 1996-2026
+  - best actress # 32 Events: 1996-2027
   - best actress in a comedy # 6 Events: 2013-2014, 2016-2019
   - best actress in a comedy movie # 1 Event: 2015
-  - best actress in a comedy series # 9 Events: 2018-2026
-  - best actress in a drama series # 9 Events: 2018-2026
+  - best actress in a comedy series # 10 Events: 2018-2027
+  - best actress in a drama series # 10 Events: 2018-2027
   - best actress in a limited series or a movie made for television # 1 Event: 2021
-  - best actress in a limited series or movie made for television # 6 Events: 2020, 2022-2026
+  - best actress in a limited series or movie made for television # 7 Events: 2020, 2022-2027
   - best actress in a movie made for television or limited series # 2 Events: 2018-2019
   - best actress in a picture made for television # 1 Event: 2002
   - best actress in an action movie # 5 Events: 2013-2016-2
-  - best adapted screenplay # 15 Events: 2012-2026
-  - best animated feature # 24 Events: 2001, 2003-2020, 2022-2026
+  - best adapted screenplay # 16 Events: 2012-2027
+  - best animated feature # 25 Events: 2001, 2003-2020, 2022-2027
   - best animated film # 4 Events: 1999-2002
-  - best animated series # 6 Events: 2020, 2022-2026
+  - best animated series # 7 Events: 2020, 2022-2027
   - best animation series # 2 Events: 2018-2019
   - best art direction # 7 Events: 2010-2016
-  - best casting/ensemble # 1 Event: 2026
+  - best casting/ensemble # 2 Events: 2026-2027
   - best child performance # 4 Events: 1997-1998, 2000-2001
-  - best cinematography # 18 Events: 2001, 2010-2026
+  - best cinematography # 19 Events: 2001, 2010-2027
   - best comedy # 8 Events: 2013-2014, 2016-2021
-  - best comedy movie # 13 Events: 2006-2012, 2015, 2022-2026
-  - best comedy series # 9 Events: 2018-2026
-  - best comedy special # 7 Events: 2020-2026
+  - best comedy movie # 14 Events: 2006-2012, 2015, 2022-2027
+  - best comedy series # 10 Events: 2018-2027
+  - best comedy special # 8 Events: 2020-2027
   - best composer # 8 Events: 2002-2009
-  - best costume design # 17 Events: 2010-2026
+  - best costume design # 18 Events: 2010-2027
   - best digital acting performance # 1 Event: 2003
-  - best director # 31 Events: 1996-2026
+  - best director # 32 Events: 1996-2027
   - best documentary # 8 Events: 1996-1999, 2003-2004, 2006, 2008
   - best documentary feature # 10 Events: 2005, 2007, 2009-2016
-  - best drama series # 9 Events: 2018-2026
-  - best editing # 17 Events: 2010-2026
+  - best drama series # 10 Events: 2018-2027
+  - best editing # 18 Events: 2010-2027
   - best family film # 7 Events: 1996-2001, 2008
   - best family film (live action) # 3 Events: 2005-2007
   - best family film - live action # 3 Events: 2002-2004
   - best feature documentary # 2 Events: 2000-2001
-  - best foreign language film # 20 Events: 2007-2026
-  - best foreign language series # 5 Events: 2022-2026
+  - best foreign language film # 21 Events: 2007-2027
+  - best foreign language series # 6 Events: 2022-2027
   - best foreign-language film # 11 Events: 1996-2006
-  - best hair & makeup # 11 Events: 2015-2020, 2022-2026
+  - best hair & makeup # 12 Events: 2015-2020, 2022-2027
   - best hair and makeup # 1 Event: 2021
   - best inanimate object # 1 Event: 2001
-  - best limited series # 9 Events: 2018-2026
+  - best limited series # 10 Events: 2018-2027
   - best makeup # 5 Events: 2010-2014
-  - best movie made for television # 8 Events: 2018, 2020-2026
+  - best movie made for television # 9 Events: 2018, 2020-2027
   - best movie made for tv # 1 Event: 2019
-  - best original screenplay # 15 Events: 2012-2026
-  - best picture # 31 Events: 1996-2026
+  - best original screenplay # 16 Events: 2012-2027
+  - best picture # 32 Events: 1996-2027
   - best picture made for television # 12 Events: 1998-1999, 2002-2011
   - best popular movie # 1 Event: 2005
-  - best production design # 11 Events: 2001, 2016-2-2026
+  - best production design # 12 Events: 2001, 2016-2-2027
   - best reality competition series # 1 Event: 2018
   - best reality show host # 1 Event: 2018
   - best sci-fi/horror movie # 8 Events: 2013-2020
-  - best score # 20 Events: 1999-2001, 2010-2026
+  - best score # 21 Events: 1999-2001, 2010-2027
   - best screenplay # 3 Events: 1996-1997, 2002
   - best screenplay, adapted # 6 Events: 1998-2001, 2010-2011
   - best screenplay, original # 6 Events: 1998-2001, 2010-2011
   - best short form series # 1 Event: 2021
-  - best song # 28 Events: 1999-2026
-  - best sound # 4 Events: 2010-2012, 2026
+  - best song # 29 Events: 1999-2027
+  - best sound # 5 Events: 2010-2012, 2026-2027
   - best soundtrack # 3 Events: 2005-2007
   - best structured reality show # 1 Event: 2018
-  - best stunt design # 1 Event: 2026
-  - best supporting actor # 31 Events: 1996-2026
-  - best supporting actor in a comedy series # 9 Events: 2018-2026
-  - best supporting actor in a drama series # 9 Events: 2018-2026
+  - best stunt design # 2 Events: 2026-2027
+  - best supporting actor # 32 Events: 1996-2027
+  - best supporting actor in a comedy series # 10 Events: 2018-2027
+  - best supporting actor in a drama series # 10 Events: 2018-2027
   - best supporting actor in a limited series or a movie made for television # 1 Event: 2021
-  - best supporting actor in a limited series or movie made for television # 6 Events: 2020, 2022-2026
+  - best supporting actor in a limited series or movie made for television # 7 Events: 2020, 2022-2027
   - best supporting actor in a movie made for television or limited series # 1 Event: 2018
   - best supporting actor in a movie or limited series # 1 Event: 2019
-  - best supporting actress # 31 Events: 1996-2026
-  - best supporting actress in a comedy series # 9 Events: 2018-2026
-  - best supporting actress in a drama series # 9 Events: 2018-2026
+  - best supporting actress # 32 Events: 1996-2027
+  - best supporting actress in a comedy series # 10 Events: 2018-2027
+  - best supporting actress in a drama series # 10 Events: 2018-2027
   - best supporting actress in a limited series or a movie made for television # 1 Event: 2021
-  - best supporting actress in a limited series or movie made for television # 6 Events: 2020, 2022-2026
+  - best supporting actress in a limited series or movie made for television # 7 Events: 2020, 2022-2027
   - best supporting actress in a movie made for television or limited series # 1 Event: 2018
   - best supporting actress in a movie or limited series # 1 Event: 2019
   - best talk show # 8 Events: 2018, 2020-2026
   - best unstructured reality show # 1 Event: 2018
-  - best variety series # 1 Event: 2026
-  - best visual effects # 17 Events: 2010-2026
+  - best variety series # 2 Events: 2026-2027
+  - best visual effects # 18 Events: 2010-2027
   - best writer # 7 Events: 2003-2009
   - best young actor # 4 Events: 2005-2008
-  - best young actor/actress # 20 Events: 2002-2004, 2010-2026
+  - best young actor/actress # 21 Events: 2002-2004, 2010-2027
   - best young actor/actress (under 21) # 1 Event: 2009
   - best young actress # 4 Events: 2005-2008
   - breakthrough artist # 5 Events: 1997-2001
@@ -3451,6 +3451,7 @@ ev0000349: # Film Independent Spirit Awards (https://www.imdb.com/event/ev000034
   - best first screenplay # 33 Events: 1995-2027
   - best foreign film # 24 Events: 1988-2011
   - best international film # 16 Events: 2012-2027
+  - best international first feature # 1 Event: 2027
   - best lead performance # 5 Events: 2023-2027
   - best lead performance in a new scripted series # 5 Events: 2023-2027
   - best male lead # 37 Events: 1986-2022

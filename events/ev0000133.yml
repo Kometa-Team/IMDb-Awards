@@ -1,5 +1,136 @@
 # Critics Choice Awards
-'2026':  # https://www.imdb.com/event/ev0000133/2026/1/
+'2027':  # https://www.imdb.com/event/ev0000133/2027/1/
+  critics choice award:
+    best actor:
+      nominee: [tt11995650, tt12042730, tt15799564, tt33764258, tt36482679, tt37363222]
+      winner: []
+    best actor in a comedy series:
+      nominee: [tt10986410, tt15677150, tt21433690, tt33332385, tt36153709, tt40197357]
+      winner: []
+    best actor in a drama series:
+      nominee: [tt15715850, tt17491088, tt26598805, tt27444205, tt31938062, tt33270224]
+      winner: []
+    best actor in a limited series or movie made for television:
+      nominee: [tt15232564, tt21097264, tt32061880, tt32252887, tt32767294, tt34385331]
+      winner: []
+    best actress:
+      nominee: [tt14173636, tt15047880, tt25399154, tt34718200, tt37287335, tt37803364]
+      winner: []
+    best actress in a comedy series:
+      nominee: [tt0434672, tt11815682, tt14218830, tt14879018, tt26591110, tt31137273]
+      winner: []
+    best actress in a drama series:
+      nominee: [tt10970762, tt17491088, tt26598805, tt33204276, tt36303968, tt4406178]
+      winner: []
+    best actress in a limited series or movie made for television:
+      nominee: [tt15232564, tt21097264, tt31842126, tt32937780, tt33100314, tt36786185]
+      winner: []
+    best adapted screenplay:
+      nominee: [tt12042730, tt14173636, tt31378509, tt33764258, tt35511966, tt36834996]
+      winner: []
+    best animated feature:
+      nominee: [tt1756855, tt18270542, tt2056785, tt22183852, tt26443616, tt29355505]
+      winner: []
+    best animated series:
+      nominee: [tt0096697, tt0121955, tt14681596, tt14681924, tt16026746, tt6741278]
+      winner: []
+    best casting/ensemble:
+      nominee: [tt11995650, tt15095848, tt15799564, tt33764258, tt35511966, tt38058097]
+      winner: []
+    best cinematography:
+      nominee: [tt12042730, tt2056785, tt31378509, tt31450459, tt33764258, tt35511966]
+      winner: []
+    best comedy movie:
+      nominee: [tt14173636, tt15799564, tt1756855, tt32565993, tt34718200, tt38058097]
+      winner: []
+    best comedy series:
+      nominee: [tt0434672, tt11379026, tt11815682, tt15677150, tt31137273, tt33049767, tt33332385, tt36153709]
+      winner: []
+    best comedy special:
+      nominee: [tt38575417, tt38687274, tt39132072, tt41269788, tt41592024, tt49625485]
+      winner: []
+    best costume design:
+      nominee: [tt29611136, tt30827810, tt31378509, tt32897959, tt33764258, tt35511966]
+      winner: []
+    best director:
+      nominee: [tt14173636, tt15799564, tt31378509, tt33764258, tt35511966, tt45368240]
+      winner: []
+    best drama series:
+      nominee: [tt15017118, tt17491088, tt26545992, tt27444205, tt31938062, tt33270224, tt36303968, tt4406178]
+      winner: []
+    best editing:
+      nominee: [tt12042730, tt31378509, tt33764258, tt35511966, tt37287335, tt45368240]
+      winner: []
+    best foreign language film:
+      nominee: [tt35410859, tt35511966, tt36834996, tt37118301, tt37304295, tt37803364]
+      winner: []
+    best foreign language series:
+      nominee: [tt2531336, tt31844643, tt33022938, tt34809853, tt37158600, tt9892936]
+      winner: []
+    best hair & makeup:
+      nominee: [tt11378946, tt29611136, tt31378509, tt31450459, tt32141377, tt33764258]
+      winner: []
+    best limited series:
+      nominee: [tt15232564, tt18224594, tt21097264, tt31614143, tt32252887, tt32767294, tt34385331, tt37022512]
+      winner: []
+    best movie made for television:
+      nominee: [tt10375624, tt28014327, tt30343126, tt33100314, tt36590417, tt36619926]
+      winner: []
+    best original screenplay:
+      nominee: [tt11995650, tt15799564, tt34718200, tt37171180, tt37287335, tt38058097]
+      winner: []
+    best picture:
+      nominee: [tt11995650, tt12042730, tt14173636, tt15799564, tt31378509, tt33764258, tt35511966, tt37363222, tt37803364, tt45368240]
+      winner: []
+    best production design:
+      nominee: [tt12042730, tt2056785, tt26657236, tt31378509, tt31450459, tt33764258]
+      winner: []
+    best score:
+      nominee: [tt12042730, tt33764258, tt34384661, tt35511966, tt36415529, tt45368240]
+      winner: []
+    best song:
+      nominee: [tt29355505, tt32267691, tt33764258, tt34718200, tt35511966, tt36415529]
+      winner: []
+    best sound:
+      nominee: [tt12042730, tt31378509, tt33296751, tt33764258, tt34384661, tt36415529]
+      winner: []
+    best stunt design:
+      nominee: [tt22084616, tt31378509, tt33311069, tt33764258, tt34384661, tt36408401]
+      winner: []
+    best supporting actor:
+      nominee: [tt15799564, tt33764258, tt34718200, tt35511966, tt37171180]
+      winner: []
+    best supporting actor in a comedy series:
+      nominee: [tt0072562, tt14879018, tt15677150, tt26933824, tt31137273, tt36153709]
+      winner: []
+    best supporting actor in a drama series:
+      nominee: [tt15017118, tt17491088, tt27497448, tt31938062]
+      winner: []
+    best supporting actor in a limited series or movie made for television:
+      nominee: [tt14403178, tt21097264, tt30051064, tt31842126, tt34385331]
+      winner: []
+    best supporting actress:
+      nominee: [tt13652154, tt14173636, tt33764258, tt36834996, tt45368240]
+      winner: []
+    best supporting actress in a comedy series:
+      nominee: [tt11815682, tt26933824, tt30826447, tt31137273, tt33332385, tt36153709]
+      winner: []
+    best supporting actress in a drama series:
+      nominee: [tt17491088, tt27444205, tt31938062, tt33270224, tt36303968, tt4406178]
+      winner: []
+    best supporting actress in a limited series or movie made for television:
+      nominee: [tt14403178, tt15232564, tt21097264, tt31842126, tt34385331]
+      winner: []
+    best variety series:
+      nominee: [tt0072562, tt0320037, tt27790101, tt3513388, tt3530232, tt6556992]
+      winner: []
+    best visual effects:
+      nominee: [tt12042730, tt1756855, tt2056785, tt31378509, tt33764258, tt34384661]
+      winner: []
+    best young actor/actress:
+      nominee: [tt11378946, tt13652154, tt32321285, tt35410859, tt36415529, tt38058097]
+      winner: []
+'2026': # https://www.imdb.com/event/ev0000133/2026/1/
   critics choice award:
     best actor:
       nominee: [tt27847051, tt29768334, tt30144839, tt31193180, tt32536315, tt32916440]
