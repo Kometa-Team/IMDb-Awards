@@ -1,5 +1,82 @@
 # Golden Globes, USA
-'2026':  # https://www.imdb.com/event/ev0000292/2026/1/
+'2027':  # https://www.imdb.com/event/ev0000292/2027/1/
+  golden globe:
+    best director - motion picture:
+      nominee: [tt14173636, tt15799564, tt31450459, tt33764258, tt34718200, tt35511966]
+      winner: []
+    best motion picture - animated:
+      nominee: [tt1756855, tt18270542, tt2056785, tt22183852, tt29355505, tt36639956]
+      winner: []
+    best motion picture - drama:
+      nominee: [tt33764258, tt35410859, tt35511966, tt36834996, tt37803364, tt38058097]
+      winner: []
+    best motion picture - non-english language:
+      nominee: [tt35410859, tt35511966, tt36834996, tt37118301, tt37304295, tt37803364]
+      winner: []
+    best original score - motion picture:
+      nominee: [tt12042730, tt31378509, tt33764258, tt36415529, tt37171180]
+      winner: []
+    best original song - motion picture:
+      nominee: [tt2056785, tt29355505, tt33764258, tt34718200, tt35511966, tt36415529]
+      winner: []
+    best performance by a female actor in a limited series, anthology series or motion picture made for television:
+      nominee: [tt14403178, tt15232564, tt21097264, tt34675596, tt34866681, tt36786185]
+      winner: []
+    best performance by a female actor in a motion picture - drama:
+      nominee: [tt15047880, tt25399154, tt35410859, tt36834996, tt37020296, tt37803364]
+      winner: []
+    best performance by a female actor in a motion picture - musical or comedy:
+      nominee: [tt14173636, tt29611136, tt33071426, tt34718200, tt35298123, tt37287335]
+      winner: []
+    best performance by a female actor in a supporting role in any motion picture:
+      nominee: [tt14173636, tt33764258, tt35638092, tt36834996, tt37304295]
+      winner: []
+    best performance by a female actor in a supporting role on television:
+      nominee: [tt11815682, tt14403178, tt17491088, tt31137273, tt33332385, tt34385331]
+      winner: []
+    best performance by a female actor in a television series - drama:
+      nominee: [tt10970762, tt17491088, tt33204276, tt36303968, tt4406178, tt8772296]
+      winner: []
+    best performance by a female actor in a television series - musical or comedy:
+      nominee: [tt0434672, tt10986410, tt11815682, tt14452776, tt30826447, tt31137273]
+      winner: []
+    best performance by a male actor in a limited series, anthology series or motion picture made for television:
+      nominee: [tt14403178, tt21097264, tt32252887, tt32767294, tt34385331, tt34675596]
+      winner: []
+    best performance by a male actor in a motion picture - drama:
+      nominee: [tt33764258, tt34206385, tt35410859, tt36415529, tt36482679, tt37363222]
+      winner: []
+    best performance by a male actor in a motion picture - musical or comedy:
+      nominee: [tt11995650, tt12042730, tt14173636, tt15799564, tt31450459, tt37171180]
+      winner: []
+    best performance by a male actor in a supporting role in any motion picture:
+      nominee: [tt14173636, tt15799564, tt33764258, tt34718200, tt35511966, tt37171180]
+      winner: []
+    best performance by a male actor in a supporting role on television:
+      nominee: [tt14403178, tt15677150, tt21097264, tt27995113, tt34385331, tt5875444]
+      winner: []
+    best performance by a male actor in a television series - drama:
+      nominee: [tt16418808, tt17491088, tt27444205, tt31510819, tt31938062, tt5875444]
+      winner: []
+    best performance by a male actor in a television series - musical or comedy:
+      nominee: [tt10986410, tt14452776, tt30460310, tt31289994, tt32420734, tt33332385]
+      winner: []
+    best screenplay - motion picture:
+      nominee: [tt14173636, tt15799564, tt34718200, tt35511966, tt36834996, tt37803364]
+      winner: []
+    best television limited series, anthology series, or motion picture made for television:
+      nominee: [tt14403178, tt15232564, tt21097264, tt32252887, tt32767294, tt34385331]
+      winner: []
+    best television series - drama:
+      nominee: [tt11540908, tt17491088, tt27497448, tt31938062, tt36303968, tt5875444]
+      winner: []
+    best television series - musical or comedy:
+      nominee: [tt11691774, tt11815682, tt14452776, tt30460310, tt31137273, tt33332385]
+      winner: []
+    cinematic and box office achievement:
+      nominee: [tt11378946, tt22084616, tt26657236, tt29355505, tt33764258, tt34384661, tt37287335, tt45368240]
+      winner: []
+'2026': # https://www.imdb.com/event/ev0000292/2026/1/
   golden globe:
     best director - motion picture:
       nominee: [tt1312221, tt14905854, tt27714581, tt30144839, tt31193180, tt36491653]
