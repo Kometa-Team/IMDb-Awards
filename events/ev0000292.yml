@@ -10,11 +10,14 @@
     best motion picture - drama:
       nominee: [tt33764258, tt35410859, tt35511966, tt36834996, tt37803364, tt38058097]
       winner: []
+    best motion picture - musical or comedy:
+      nominee: [tt11995650, tt12042730, tt14173636, tt15799564, tt34718200, tt37287335]
+      winner: []
     best motion picture - non-english language:
       nominee: [tt35410859, tt35511966, tt36834996, tt37118301, tt37304295, tt37803364]
       winner: []
     best original score - motion picture:
-      nominee: [tt12042730, tt31378509, tt33764258, tt36415529, tt37171180]
+      nominee: [tt12042730, tt31378509, tt33764258, tt35511966, tt36415529, tt37171180]
       winner: []
     best original song - motion picture:
       nominee: [tt2056785, tt29355505, tt33764258, tt34718200, tt35511966, tt36415529]
@@ -60,6 +63,15 @@
       winner: []
     best performance by a male actor in a television series - musical or comedy:
       nominee: [tt10986410, tt14452776, tt30460310, tt31289994, tt32420734, tt33332385]
+      winner: []
+    best performance in stand-up comedy on television:
+      nominee: [tt38575417, tt39132072, tt41269788, tt41378543, tt41592024, tt45915205]
+      winner: []
+    best podcast:
+      nominee: [tt0805978, tt11959562, tt12825566, tt16044988, tt22476986, tt35684666]
+      winner: []
+    best score - motion picture:
+      nominee: [tt12042730, tt31378509, tt33764258, tt35511966, tt36415529, tt37171180]
       winner: []
     best screenplay - motion picture:
       nominee: [tt14173636, tt15799564, tt34718200, tt35511966, tt36834996, tt37803364]
