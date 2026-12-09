@@ -4556,6 +4556,7 @@ ev0000659: # Toronto International Film Festival (https://www.imdb.com/event/ev0
   - best director # 2 Events: 1993, 2024
   - best experimental film # 1 Event: 2026
   - best film # 25 Events: 1982, 1996-1998, 2000, 2003-2006, 2009-2010, 2013-2026
+  - best international film # 1 Event: 2026
   - best international indie feature script # 1 Event: 2026
   - best international short film # 11 Events: 1996, 2014-2021, 2024, 2026
   - best screenplay # 2 Events: 2006, 2018
@@ -5852,11 +5853,11 @@ ev0011808: # Indian Film Festival Of Melbourne (https://www.imdb.com/event/ev001
   - rainbow stories award # 1 Event: 2023
   - special mention # 1 Event: 2024
 ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
-  years: ['2025', '2024', '2023', '2022', '2021', '2020']
+  years: ['2026', '2025', '2024', '2023', '2022', '2021', '2020']
   awards:  # Award Options: Filmfare OTT Awards
   - critics choice award # 6 Events: 2020-2025
   - filmfare award # 3 Events: 2022, 2024-2025
-  - popular award # 6 Events: 2020-2025
+  - popular award # 7 Events: 2020-2026
   - short film award # 1 Event: 2023
   - technical award # 6 Events: 2020-2025
   categories: # Category Options: Filmfare OTT Awards
@@ -5875,6 +5876,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - 'best actor, series (female): drama' # 1 Event: 2025
   - 'best actor, series (male): comedy' # 1 Event: 2025
   - 'best actor, series (male): drama' # 1 Event: 2025
+  - 'best actor, series: drama' # 1 Event: 2026
   - best actor, web original film (female) # 1 Event: 2025
   - best actor, web original film (male) # 1 Event: 2025
   - 'best actor: comedy' # 4 Events: 2020-2023
@@ -5913,7 +5915,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best dialogue (web original film) # 3 Events: 2023-2025
   - best dialogue, series # 1 Event: 2025
   - best dialogues # 1 Event: 2020
-  - best director # 5 Events: 2020-2024
+  - best director # 6 Events: 2020-2024, 2026
   - best director (short film) # No Events Found
   - best director - series # 2 Events: 2023-2024
   - best director - short film # 1 Event: 2023

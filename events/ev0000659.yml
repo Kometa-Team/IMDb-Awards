@@ -2,7 +2,7 @@
 '2026':  # https://www.imdb.com/event/ev0000659/2026/1/
   people's choice award:
     best film:
-      nominee: [tt11995650, tt15095848, tt35511966, tt43704159]
+      nominee: [tt11995650, tt15095848, tt35511966, tt36985382, tt43704159]
       winner: [tt35511966]
     documentary:
       nominee: [tt42387153, tt43746601, tt43748488]
@@ -68,6 +68,9 @@
     best film:
       nominee: [tt37363222, tt37803364, tt38708063]
       winner: [tt37363222]
+    best international film:
+      nominee: [tt36985382]
+      winner: []
   best canadian discovery award:
     best canadian discovery award:
       nominee: [tt34424722]
