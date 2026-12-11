@@ -1,5 +1,46 @@
 # Awards of the International Indian Film Academy (IIFA)
-'2026':  # https://www.imdb.com/event/ev0000361/2026/1/
+'2027':  # https://www.imdb.com/event/ev0000361/2027/1/
+  iifa award:
+    best actor in a leading role:
+      nominee: [tt27050858, tt27988879, tt28773062, tt34339725, tt36300841, tt39139925]
+      winner: []
+    best actor in a supporting role:
+      nominee: [tt27050858, tt27988879, tt37333137, tt39139925]
+      winner: []
+    best actress in a leading role:
+      nominee: [tt27050858, tt32634611, tt34498111, tt35064672, tt37333137, tt37544992]
+      winner: []
+    best actress in a supporting role:
+      nominee: [tt27050858, tt27988879, tt34339725, tt36300841, tt37333137, tt40856286]
+      winner: []
+    best director:
+      nominee: [tt27050858, tt27988879, tt32634611, tt37333137, tt39139925, tt39390582]
+      winner: []
+    best lyrics:
+      nominee: [tt35064672, tt37333137, tt39139925, tt39390582]
+      winner: []
+    best music direction:
+      nominee: [tt27988879, tt31969779, tt35064672, tt37333137, tt39139925, tt39390582]
+      winner: []
+    best performance in a negative role:
+      nominee: [tt27050858, tt27988879, tt34339725, tt37544992, tt39139925]
+      winner: []
+    best picture:
+      nominee: [tt27050858, tt27988879, tt28773062, tt37333137, tt39139925, tt39390582]
+      winner: []
+    best playback singer - female:
+      nominee: [tt27050858, tt37333137, tt39139925, tt39390582]
+      winner: []
+    best playback singer - male:
+      nominee: [tt35064672, tt37333137, tt39139925, tt39390582]
+      winner: []
+    best story - adapted:
+      nominee: [tt27988879, tt28773062, tt36118360, tt39390582, tt40002798]
+      winner: []
+    best story - original:
+      nominee: [tt15464188, tt27050858, tt31806773, tt37333137, tt37544992, tt39139925]
+      winner: []
+'2026': # https://www.imdb.com/event/ev0000361/2026/1/
   iifa award:
     best actor in a leading role:
       nominee: [tt33014583]

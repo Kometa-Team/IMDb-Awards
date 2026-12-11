@@ -3476,11 +3476,11 @@ ev0000349: # Film Independent Spirit Awards (https://www.imdb.com/event/ev000034
   - special distinction award # 8 Events: 1986-1987, 1991, 1995, 2004-2005, 2007, 2015
   - truer than fiction award # 30 Events: 1997-2025, 2027
 ev0000361: # Awards of the International Indian Film Academy (IIFA) (https://www.imdb.com/event/ev0000361)
-  years: ['2026', '2025', '2024', '2023', '2022', '2020', '2019', '2018', '2017', '2016', '2015', '2014', '2013', '2012', '2011', '2010', '2009', '2008', '2007', '2006', '2005', '2004', '2003', '2002',
-    '2001', '2000']
+  years: ['2027', '2026', '2025', '2024', '2023', '2022', '2020', '2019', '2018', '2017', '2016', '2015', '2014', '2013', '2012', '2011', '2010', '2009', '2008', '2007', '2006', '2005', '2004', '2003',
+    '2002', '2001', '2000']
   awards:  # Award Options: Awards of the International Indian Film Academy (IIFA)
   - award for technical excellence # 13 Events: 2000-2008, 2010-2012, 2014
-  - iifa award # 5 Events: 2022-2026
+  - iifa award # 6 Events: 2022-2027
   - iifa digital award # 2 Events: 2025-2026
   - iifa golden decade honour # 1 Event: 2009
   - international indian film academy award # 4 Events: 2017-2018, 2024-2025
@@ -3491,16 +3491,16 @@ ev0000361: # Awards of the International Indian Film Academy (IIFA) (https://www
   categories: # Category Options: Awards of the International Indian Film Academy (IIFA)
   - best action # 14 Events: 2003, 2005-2017
   - best actor - supporting role # No Events Found
-  - best actor in a leading role # 24 Events: 2000-2020, 2024-2026
+  - best actor in a leading role # 25 Events: 2000-2020, 2024-2027
   - best actor in a leading role - female # 2 Events: 2022-2023
   - best actor in a leading role - male # 2 Events: 2022-2023
   - best actor in a negative role # No Events Found
-  - best actor in a supporting role # 18 Events: 2001-2002, 2004-2019
+  - best actor in a supporting role # 19 Events: 2001-2002, 2004-2019, 2027
   - best actor in a supporting role - female # 2 Events: 2022-2023
   - best actor in a supporting role - male # 2 Events: 2022-2023
   - best actress - supporting role # No Events Found
-  - best actress in a leading role # 24 Events: 2000-2020, 2024-2026
-  - best actress in a supporting role # 18 Events: 2001-2002, 2004-2019
+  - best actress in a leading role # 25 Events: 2000-2020, 2024-2027
+  - best actress in a supporting role # 19 Events: 2001-2002, 2004-2019, 2027
   - best adaptation # 1 Event: 2007
   - best art direction # 11 Events: 2000-2003, 2005-2011
   - best background score # 18 Events: 2000-2007, 2010-2012, 2014, 2019-2024, 2026
@@ -3517,7 +3517,7 @@ ev0000361: # Awards of the International Indian Film Academy (IIFA) (https://www
   - best debut director # 3 Events: 2005, 2013, 2025
   - best dialogue # 23 Events: 2000-2012, 2014-2017, 2019-2022, 2024-2026
   - best dialogues # 4 Events: 2013, 2018, 2023, 2025
-  - best director # 26 Events: 2000-2026
+  - best director # 27 Events: 2000-2027
   - best director, series # 2 Events: 2025-2026
   - best docu series/docu film # 2 Events: 2025-2026
   - best editing # 26 Events: 2000-2026
@@ -3525,13 +3525,13 @@ ev0000361: # Awards of the International Indian Film Academy (IIFA) (https://www
   - best film # 10 Events: 2000, 2009-2011, 2015-2019, 2025
   - best international film # 1 Event: 2026
   - best lyricist # 12 Events: 2000-2001, 2004-2005, 2007-2012, 2014, 2019
-  - best lyrics # 10 Events: 2002-2003, 2006, 2018, 2020-2026
+  - best lyrics # 11 Events: 2002-2003, 2006, 2018, 2020-2027
   - best make up # 2 Events: 2000, 2003
   - best make-up # 2 Events: 2002, 2014
   - best makeup # 13 Events: 2004-2013, 2015-2017
   - best male debut # 3 Events: 2001, 2006, 2014
   - best music design # 1 Event: 2025
-  - best music direction # 7 Events: 2002, 2020-2026
+  - best music direction # 8 Events: 2002, 2020-2027
   - best music director # 19 Events: 2000-2001, 2003-2019
   - best performance by an actor in a negative role # 12 Events: 2000-2002, 2004-2005, 2007-2008, 2010-2013, 2017
   - best performance in a comic role # 5 Events: 2006, 2008-2009, 2014, 2016
@@ -3539,14 +3539,14 @@ ev0000361: # Awards of the International Indian Film Academy (IIFA) (https://www
   - best performance in a leading role - male # 2 Events: 2025-2026
   - best performance in a leading role series - female # 2 Events: 2025-2026
   - best performance in a leading role series - male # 2 Events: 2025-2026
-  - best performance in a negative role # 9 Events: 2005-2006, 2008-2009, 2014, 2016, 2024-2026
+  - best performance in a negative role # 10 Events: 2005-2006, 2008-2009, 2014, 2016, 2024-2027
   - best performance in a supporting role - female # 2 Events: 2025-2026
   - best performance in a supporting role - male # 2 Events: 2025-2026
   - best performance in a supporting role series - female # 2 Events: 2025-2026
   - best performance in a supporting role series - male # 2 Events: 2025-2026
-  - best picture # 17 Events: 2001-2008, 2012-2014, 2020-2026
-  - best playback singer - female # 26 Events: 2000-2026
-  - best playback singer - male # 26 Events: 2000-2026
+  - best picture # 18 Events: 2001-2008, 2012-2014, 2020-2027
+  - best playback singer - female # 27 Events: 2000-2027
+  - best playback singer - male # 27 Events: 2000-2027
   - best production design # 5 Events: 2012-2015, 2017
   - best reality or non scripted series # 2 Events: 2025-2026
   - best regional film # 1 Event: 2015
@@ -3563,8 +3563,8 @@ ev0000361: # Awards of the International Indian Film Academy (IIFA) (https://www
   - best story # 19 Events: 2000-2002, 2004-2014, 2016-2020
   - best story (original) # 2 Events: 2025-2026
   - best story (original), series # 2 Events: 2025-2026
-  - best story - adapted # 5 Events: 2022-2026
-  - best story - original # 5 Events: 2022-2026
+  - best story - adapted # 6 Events: 2022-2027
+  - best story - original # 6 Events: 2022-2027
   - best story in popular category (original) # 1 Event: 2025
   - best supporting actor # 6 Events: 2000, 2003, 2020, 2024-2026
   - best supporting actress # 6 Events: 2000, 2003, 2020, 2024-2026
@@ -3946,12 +3946,12 @@ ev0000467: # National Film Awards, India (https://www.imdb.com/event/ev0000467)
   - special mention (child actor) # 1 Event: 1996
   - third best feature film in bengali # 1 Event: 1958
 ev0000468: # National Film Preservation Board, USA (https://www.imdb.com/event/ev0000468)
-  years: ['2025', '2024', '2023', '2022', '2021', '2020', '2019', '2018', '2017', '2016', '2015', '2014', '2013', '2012', '2011', '2010', '2009', '2008', '2007', '2006', '2005', '2004', '2003', '2002',
-    '2001', '2000', '1999', '1998', '1997', '1996', '1995', '1994', '1993', '1992', '1991', '1990', '1989']
+  years: ['2026', '2025', '2024', '2023', '2022', '2021', '2020', '2019', '2018', '2017', '2016', '2015', '2014', '2013', '2012', '2011', '2010', '2009', '2008', '2007', '2006', '2005', '2004', '2003',
+    '2002', '2001', '2000', '1999', '1998', '1997', '1996', '1995', '1994', '1993', '1992', '1991', '1990', '1989']
   awards:  # Award Options: National Film Preservation Board, USA
-  - national film registry # 37 Events: 1989-2025
+  - national film registry # 38 Events: 1989-2026
   categories: # Category Options: National Film Preservation Board, USA
-  - national film preservation board # 18 Events: 1992, 2000, 2005, 2010, 2012-2025
+  - national film preservation board # 19 Events: 1992, 2000, 2005, 2010, 2012-2026
   - national film registry # 24 Events: 1989-2009, 2011-2013
 ev0000530: # People's Choice Awards, USA (https://www.imdb.com/event/ev0000530)
   years: ['2024', '2022', '2021', '2020', '2019', '2018', '2017', '2016', '2015', '2014', '2013', '2012', '2011', '2010', '2009', '2008', '2007', '2006', '2005', '2004', '2003', '2002', '2001', '2000',
