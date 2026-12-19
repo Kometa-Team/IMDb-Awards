@@ -5855,8 +5855,8 @@ ev0011808: # Indian Film Festival Of Melbourne (https://www.imdb.com/event/ev001
 ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   years: ['2026', '2025', '2024', '2023', '2022', '2021', '2020']
   awards:  # Award Options: Filmfare OTT Awards
-  - critics choice award # 6 Events: 2020-2025
-  - filmfare award # 3 Events: 2022, 2024-2025
+  - critics choice award # 7 Events: 2020-2026
+  - filmfare award # 4 Events: 2022, 2024-2026
   - popular award # 7 Events: 2020-2026
   - short film award # 1 Event: 2023
   - technical award # 6 Events: 2020-2025
@@ -5876,6 +5876,8 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - 'best actor, series (female): drama' # 1 Event: 2025
   - 'best actor, series (male): comedy' # 1 Event: 2025
   - 'best actor, series (male): drama' # 1 Event: 2025
+  - "best actor, series, critics': drama" # 1 Event: 2026
+  - 'best actor, series: comedy' # 1 Event: 2026
   - 'best actor, series: drama' # 1 Event: 2026
   - best actor, web original film (female) # 1 Event: 2025
   - best actor, web original film (male) # 1 Event: 2025
@@ -5887,6 +5889,8 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best actress - film # 1 Event: 2024
   - best actress - short film # 1 Event: 2023
   - best actress - web original film # 2 Events: 2023-2024
+  - "best actress, series, critics': drama" # 1 Event: 2026
+  - 'best actress, series: drama' # 1 Event: 2026
   - 'best actress: comedy' # 4 Events: 2020-2023
   - 'best actress: short film' # 1 Event: 2025
   - 'best actress: web original film' # 4 Events: 2020-2023
@@ -5913,11 +5917,11 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best dialogue # 2 Events: 2021-2022
   - best dialogue (series) # 2 Events: 2023-2024
   - best dialogue (web original film) # 3 Events: 2023-2025
-  - best dialogue, series # 1 Event: 2025
+  - best dialogue, series # 2 Events: 2025-2026
   - best dialogues # 1 Event: 2020
   - best director # 6 Events: 2020-2024, 2026
   - best director (short film) # No Events Found
-  - best director - series # 2 Events: 2023-2024
+  - best director - series # 3 Events: 2023-2024, 2026
   - best director - short film # 1 Event: 2023
   - best director - web original film # 1 Event: 2024
   - best director, series # 1 Event: 2025
@@ -5943,7 +5947,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best original soundtrack (series) # 2 Events: 2023-2024
   - best original soundtrack, series # 1 Event: 2025
   - best original story # 3 Events: 2020-2022
-  - best original story, series # 2 Events: 2024-2025
+  - best original story, series # 3 Events: 2024-2026
   - best production design # 2 Events: 2021-2022
   - best production design (series) # 2 Events: 2023-2024
   - best production design (web original film) # 3 Events: 2023-2025
@@ -5951,7 +5955,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best screenplay # 1 Event: 2020
   - best screenplay (adapted) # 1 Event: 2021
   - best screenplay (original) # 2 Events: 2021-2022
-  - best series # 6 Events: 2020-2025
+  - best series # 7 Events: 2020-2026
   - best series - comedy # 4 Events: 2020-2023
   - best series - drama # 4 Events: 2020-2023
   - best short film (fiction) # 2 Events: 2023, 2025
@@ -5971,6 +5975,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - 'best supporting actor, series (female): drama' # 1 Event: 2025
   - 'best supporting actor, series (male): comedy' # 1 Event: 2025
   - 'best supporting actor, series (male): drama' # 1 Event: 2025
+  - 'best supporting actor, series: drama' # 1 Event: 2026
   - best supporting actor, web original film (female) # 1 Event: 2025
   - best supporting actor, web original film (male) # 1 Event: 2025
   - 'best supporting actor: comedy' # 4 Events: 2020-2023
@@ -5978,6 +5983,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best supporting actress - comedy # 1 Event: 2024
   - best supporting actress - drama # 5 Events: 2020-2024
   - best supporting actress - web original film # 1 Event: 2024
+  - 'best supporting actress, series: drama' # 1 Event: 2026
   - 'best supporting actress: comedy' # 4 Events: 2020-2023
   - 'best supporting actress: web original film' # 4 Events: 2020-2023
   - best vfx # 2 Events: 2021-2022

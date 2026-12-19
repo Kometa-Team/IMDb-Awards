@@ -1,12 +1,44 @@
 # Filmfare OTT Awards
 '2026':  # https://www.imdb.com/event/ev0035513/2026/1/
   popular award:
+    'best actor, series: comedy':
+      nominee: [tt31183656, tt37594662]
+      winner: [tt31183656, tt37594662]
     'best actor, series: drama':
+      nominee: [tt30263074, tt35674465]
+      winner: [tt35674465]
+    'best actress, series: drama':
+      nominee: [tt27853283]
+      winner: [tt27853283]
+    best dialogue, series:
       nominee: [tt30263074]
       winner: []
     best director:
       nominee: [tt30263074]
       winner: []
+    best director - series:
+      nominee: [tt27853283]
+      winner: [tt27853283]
+    best series:
+      nominee: [tt27853283]
+      winner: [tt27853283]
+    'best supporting actor, series: drama':
+      nominee: [tt9544034]
+      winner: [tt9544034]
+    'best supporting actress, series: drama':
+      nominee: [tt9398466]
+      winner: [tt9398466]
+  critics choice award:
+    "best actor, series, critics': drama":
+      nominee: [tt27853283]
+      winner: [tt27853283]
+    "best actress, series, critics': drama":
+      nominee: [tt40828245]
+      winner: [tt40828245]
+  filmfare award:
+    best original story, series:
+      nominee: [tt30263074]
+      winner: [tt30263074]
 '2025': # https://www.imdb.com/event/ev0035513/2025/1/
   popular award:
     'best actor, series (female): comedy':
