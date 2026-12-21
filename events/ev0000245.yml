@@ -1,5 +1,10 @@
 # Filmfare Awards
-'2025':  # https://www.imdb.com/event/ev0000245/2025/1/
+'2026':  # https://www.imdb.com/event/ev0000245/2026/1/
+  technical award:
+    best background score:
+      nominee: [tt28089784]
+      winner: [tt28089784]
+'2025': # https://www.imdb.com/event/ev0000245/2025/1/
   filmfare award:
     best actor:
       nominee: [tt10869778, tt13818368, tt23475174, tt27470893, tt27510174, tt27866861]

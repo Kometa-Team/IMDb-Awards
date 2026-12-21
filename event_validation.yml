@@ -3000,9 +3000,9 @@ ev0000223: # Primetime Emmy Awards (https://www.imdb.com/event/ev0000223)
   - writer of the year - series # 1 Event: 1974
   - writer of the year - special # 1 Event: 1974
 ev0000245: # Filmfare Awards (https://www.imdb.com/event/ev0000245)
-  years: ['2025', '2024', '2023', '2022', '2021', '2020', '2019', '2018', '2017', '2016', '2015', '2014', '2013', '2012', '2011', '2010', '2009', '2008', '2007', '2006', '2005', '2004', '2003', '2002',
-    '2001', '2000', '1999', '1998', '1997', '1996', '1995', '1994', '1993', '1992', '1991', '1990', '1989', '1986', '1985', '1984', '1983', '1982', '1981', '1980', '1979', '1978', '1977', '1976', '1975',
-    '1974', '1973', '1972', '1971', '1970', '1969', '1968', '1967', '1966', '1965', '1964', '1963', '1962', '1961', '1960', '1959', '1958', '1957', '1956', '1955', '1954']
+  years: ['2026', '2025', '2024', '2023', '2022', '2021', '2020', '2019', '2018', '2017', '2016', '2015', '2014', '2013', '2012', '2011', '2010', '2009', '2008', '2007', '2006', '2005', '2004', '2003',
+    '2002', '2001', '2000', '1999', '1998', '1997', '1996', '1995', '1994', '1993', '1992', '1991', '1990', '1989', '1986', '1985', '1984', '1983', '1982', '1981', '1980', '1979', '1978', '1977', '1976',
+    '1975', '1974', '1973', '1972', '1971', '1970', '1969', '1968', '1967', '1966', '1965', '1964', '1963', '1962', '1961', '1960', '1959', '1958', '1957', '1956', '1955', '1954']
   awards:  # Award Options: Filmfare Awards
   - critics' awards # 15 Events: 1986, 2002, 2011, 2013-2024
   - filmfare award # 68 Events: 1955-2018, 2020-2025
@@ -3011,7 +3011,7 @@ ev0000245: # Filmfare Awards (https://www.imdb.com/event/ev0000245)
   - short film award # 6 Events: 2017-2022
   - special award # 12 Events: 1982, 1992, 2002-2005, 2011-2014, 2018-2019
   - special mention # 1 Event: 2009
-  - technical award # 29 Events: 1955, 1970, 1979, 1984, 1993-1996, 2001, 2003, 2006-2011, 2013-2025
+  - technical award # 30 Events: 1955, 1970, 1979, 1984, 1993-1996, 2001, 2003, 2006-2011, 2013-2026
   categories: # Category Options: Filmfare Awards
   - best action # 32 Events: 1993-1996, 1998-2025
   - best actor # 70 Events: 1954-2025
@@ -3027,7 +3027,7 @@ ev0000245: # Filmfare Awards (https://www.imdb.com/event/ev0000245)
   - best art director # 14 Events: 1957-1959, 1962, 1971, 1973-1975, 1978, 1980-1981, 1985-1986, 2008
   - best art director - black and white # 6 Events: 1956, 1960, 1965, 1967, 1969-1970
   - best art director - color # 5 Events: 1966-1970
-  - best background score # 28 Events: 1998-2025
+  - best background score # 29 Events: 1998-2026
   - best choreographer # 4 Events: 1989, 1991-1992, 2012
   - best choreography # 30 Events: 1990, 1993-1996, 1998-1999, 2001-2005, 2007-2011, 2013-2025
   - best cinematographer # 15 Events: 1955, 1957-1960, 1962, 1966, 1985-1991, 2004-2005, 2009
@@ -5859,7 +5859,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - filmfare award # 4 Events: 2022, 2024-2026
   - popular award # 7 Events: 2020-2026
   - short film award # 1 Event: 2023
-  - technical award # 6 Events: 2020-2025
+  - technical award # 7 Events: 2020-2026
   categories: # Category Options: Filmfare OTT Awards
   - best actor (female) critics web original film # 1 Event: 2025
   - 'best actor (female), series, critics: drama' # 1 Event: 2025
@@ -5890,6 +5890,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best actress - short film # 1 Event: 2023
   - best actress - web original film # 2 Events: 2023-2024
   - "best actress, series, critics': drama" # 1 Event: 2026
+  - 'best actress, series: comedy' # 1 Event: 2026
   - 'best actress, series: drama' # 1 Event: 2026
   - 'best actress: comedy' # 4 Events: 2020-2023
   - 'best actress: short film' # 1 Event: 2025
@@ -5911,15 +5912,16 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best costume design (series) # 2 Events: 2023-2024
   - best costume design, series # 1 Event: 2025
   - best debut director, film # 1 Event: 2024
-  - best debut director, series # 2 Events: 2024-2025
+  - best debut director, series # 3 Events: 2024-2026
   - best debut director, web original film # 1 Event: 2025
   - best debut male, film # 1 Event: 2024
-  - best dialogue # 2 Events: 2021-2022
+  - best dialogue # 3 Events: 2021-2022, 2026
   - best dialogue (series) # 2 Events: 2023-2024
   - best dialogue (web original film) # 3 Events: 2023-2025
   - best dialogue, series # 2 Events: 2025-2026
   - best dialogues # 1 Event: 2020
   - best director # 6 Events: 2020-2024, 2026
+  - best director (kannada) # 1 Event: 2026
   - best director (short film) # No Events Found
   - best director - series # 3 Events: 2023-2024, 2026
   - best director - short film # 1 Event: 2023
@@ -5937,7 +5939,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best film, web original # 2 Events: 2024-2025
   - best music album # 1 Event: 2024
   - best music album (web original film) # 1 Event: 2025
-  - best music album, series # 1 Event: 2025
+  - best music album, series # 2 Events: 2025-2026
   - best non fiction series # 1 Event: 2024
   - best nonfiction original, series/special # 6 Events: 2020-2025
   - best original screenplay (series) # 2 Events: 2023-2024
@@ -5948,6 +5950,8 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best original soundtrack, series # 1 Event: 2025
   - best original story # 3 Events: 2020-2022
   - best original story, series # 3 Events: 2024-2026
+  - best playback singer - female, series # 1 Event: 2026
+  - best playback singer - male # 1 Event: 2026
   - best production design # 2 Events: 2021-2022
   - best production design (series) # 2 Events: 2023-2024
   - best production design (web original film) # 3 Events: 2023-2025
@@ -5975,6 +5979,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - 'best supporting actor, series (female): drama' # 1 Event: 2025
   - 'best supporting actor, series (male): comedy' # 1 Event: 2025
   - 'best supporting actor, series (male): drama' # 1 Event: 2025
+  - 'best supporting actor, series: comedy' # 1 Event: 2026
   - 'best supporting actor, series: drama' # 1 Event: 2026
   - best supporting actor, web original film (female) # 1 Event: 2025
   - best supporting actor, web original film (male) # 1 Event: 2025
@@ -5983,6 +5988,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best supporting actress - comedy # 1 Event: 2024
   - best supporting actress - drama # 5 Events: 2020-2024
   - best supporting actress - web original film # 1 Event: 2024
+  - 'best supporting actress, series: comedy' # 1 Event: 2026
   - 'best supporting actress, series: drama' # 1 Event: 2026
   - 'best supporting actress: comedy' # 4 Events: 2020-2023
   - 'best supporting actress: web original film' # 4 Events: 2020-2023

@@ -2,14 +2,20 @@
 '2026':  # https://www.imdb.com/event/ev0035513/2026/1/
   popular award:
     'best actor, series: comedy':
-      nominee: [tt31183656, tt37594662]
-      winner: [tt31183656, tt37594662]
+      nominee: [tt31183656]
+      winner: [tt31183656]
     'best actor, series: drama':
       nominee: [tt30263074, tt35674465]
       winner: [tt35674465]
+    'best actress, series: comedy':
+      nominee: [tt37594662]
+      winner: [tt37594662]
     'best actress, series: drama':
       nominee: [tt27853283]
       winner: [tt27853283]
+    best debut director, series:
+      nominee: [tt34683290]
+      winner: [tt34683290]
     best dialogue, series:
       nominee: [tt30263074]
       winner: []
@@ -22,9 +28,15 @@
     best series:
       nominee: [tt27853283]
       winner: [tt27853283]
+    'best supporting actor, series: comedy':
+      nominee: [tt34683290]
+      winner: [tt34683290]
     'best supporting actor, series: drama':
       nominee: [tt9544034]
       winner: [tt9544034]
+    'best supporting actress, series: comedy':
+      nominee: [tt10530900]
+      winner: [tt10530900]
     'best supporting actress, series: drama':
       nominee: [tt9398466]
       winner: [tt9398466]
@@ -35,10 +47,26 @@
     "best actress, series, critics': drama":
       nominee: [tt40828245]
       winner: [tt40828245]
-  filmfare award:
+  technical award:
+    best dialogue:
+      nominee: [tt34683290]
+      winner: [tt34683290]
+    best music album, series:
+      nominee: [tt34683290]
+      winner: [tt34683290]
     best original story, series:
       nominee: [tt30263074]
       winner: [tt30263074]
+    best playback singer - female, series:
+      nominee: [tt39665097]
+      winner: [tt39665097]
+    best playback singer - male:
+      nominee: [tt34683290]
+      winner: [tt34683290]
+  filmfare award:
+    best director (kannada):
+      nominee: [tt41567863]
+      winner: [tt41567863]
 '2025': # https://www.imdb.com/event/ev0035513/2025/1/
   popular award:
     'best actor, series (female): comedy':
