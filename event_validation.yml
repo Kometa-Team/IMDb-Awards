@@ -3424,8 +3424,9 @@ ev0000349: # Film Independent Spirit Awards (https://www.imdb.com/event/ev000034
   years: ['2027', '2026', '2025', '2024', '2023', '2022', '2021', '2020', '2019', '2018', '2017', '2016', '2015', '2014', '2013', '2012', '2011', '2010', '2009', '2008', '2007', '2006', '2005', '2004',
     '2003', '2002', '2001', '2000', '1999', '1998', '1997', '1996', '1995', '1994', '1993', '1992', '1991', '1990', '1989', '1988', '1987', '1986']
   awards:  # Award Options: Film Independent Spirit Awards
+  - film independent spirit award # 1 Event: 2027
   - find your audience award # 3 Events: 2011-2013
-  - independent spirit award # 42 Events: 1986-2027
+  - independent spirit award # 41 Events: 1986-2026
   - john cassavetes award # 26 Events: 2002-2027
   - producers award # 15 Events: 1998-2012
   - robert altman award # 20 Events: 2008-2027
@@ -5872,6 +5873,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best actor - film # 1 Event: 2024
   - best actor - short film # 1 Event: 2023
   - best actor - web original film # 2 Events: 2023-2024
+  - best actor, critics' web original film # 1 Event: 2026
   - 'best actor, series (female): comedy' # 1 Event: 2025
   - 'best actor, series (female): drama' # 1 Event: 2025
   - 'best actor, series (male): comedy' # 1 Event: 2025
@@ -5879,6 +5881,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - "best actor, series, critics': drama" # 1 Event: 2026
   - 'best actor, series: comedy' # 1 Event: 2026
   - 'best actor, series: drama' # 1 Event: 2026
+  - best actor, web original film # 1 Event: 2026
   - best actor, web original film (female) # 1 Event: 2025
   - best actor, web original film (male) # 1 Event: 2025
   - 'best actor: comedy' # 4 Events: 2020-2023
@@ -5889,9 +5892,11 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best actress - film # 1 Event: 2024
   - best actress - short film # 1 Event: 2023
   - best actress - web original film # 2 Events: 2023-2024
+  - best actress, critics' web original film # 1 Event: 2026
   - "best actress, series, critics': drama" # 1 Event: 2026
   - 'best actress, series: comedy' # 1 Event: 2026
   - 'best actress, series: drama' # 1 Event: 2026
+  - best actress, web original film # 1 Event: 2026
   - 'best actress: comedy' # 4 Events: 2020-2023
   - 'best actress: short film' # 1 Event: 2025
   - 'best actress: web original film' # 4 Events: 2020-2023
@@ -5902,30 +5907,31 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best background music (series) # 2 Events: 2023-2024
   - best background music (web original film) # 3 Events: 2023-2025
   - best background music, series # 1 Event: 2025
+  - best background score # 1 Event: 2026
   - best cinematographer # 1 Event: 2024
   - best cinematographer (series) # 2 Events: 2023-2024
   - best cinematographer (web original film) # 3 Events: 2023-2025
   - best cinematographer, series # 1 Event: 2025
-  - best cinematography # 4 Events: 2020-2022, 2024
-  - best comedy (series/specials) # 2 Events: 2024-2025
-  - best costume design # 3 Events: 2020-2022
+  - best cinematography # 5 Events: 2020-2022, 2024, 2026
+  - best comedy (series/specials) # 3 Events: 2024-2026
+  - best costume design # 4 Events: 2020-2022, 2026
   - best costume design (series) # 2 Events: 2023-2024
   - best costume design, series # 1 Event: 2025
   - best debut director, film # 1 Event: 2024
   - best debut director, series # 3 Events: 2024-2026
   - best debut director, web original film # 1 Event: 2025
   - best debut male, film # 1 Event: 2024
-  - best dialogue # 3 Events: 2021-2022, 2026
+  - best dialogue # 2 Events: 2021-2022
   - best dialogue (series) # 2 Events: 2023-2024
   - best dialogue (web original film) # 3 Events: 2023-2025
   - best dialogue, series # 2 Events: 2025-2026
   - best dialogues # 1 Event: 2020
-  - best director # 6 Events: 2020-2024, 2026
+  - best director # 5 Events: 2020-2024
   - best director (kannada) # 1 Event: 2026
   - best director (short film) # No Events Found
   - best director - series # 3 Events: 2023-2024, 2026
   - best director - short film # 1 Event: 2023
-  - best director - web original film # 1 Event: 2024
+  - best director - web original film # 2 Events: 2024, 2026
   - best director, series # 1 Event: 2025
   - best director, web original film # 1 Event: 2025
   - 'best director: series' # 1 Event: 2025
@@ -5940,8 +5946,9 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best music album # 1 Event: 2024
   - best music album (web original film) # 1 Event: 2025
   - best music album, series # 2 Events: 2025-2026
+  - best music album, web original film # 1 Event: 2026
   - best non fiction series # 1 Event: 2024
-  - best nonfiction original, series/special # 6 Events: 2020-2025
+  - best nonfiction original, series/special # 7 Events: 2020-2026
   - best original screenplay (series) # 2 Events: 2023-2024
   - best original screenplay (web original film) # 3 Events: 2023-2025
   - best original screenplay, series # 2 Events: 2022, 2025
@@ -5950,12 +5957,16 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best original soundtrack, series # 1 Event: 2025
   - best original story # 3 Events: 2020-2022
   - best original story, series # 3 Events: 2024-2026
-  - best playback singer - female, series # 1 Event: 2026
-  - best playback singer - male # 1 Event: 2026
+  - best playback singer (female), series # 1 Event: 2026
+  - best playback singer (female), web original film # 1 Event: 2026
+  - best playback singer (male), series # 1 Event: 2026
+  - best playback singer - female, series # No Events Found
+  - best playback singer - male # No Events Found
   - best production design # 2 Events: 2021-2022
   - best production design (series) # 2 Events: 2023-2024
   - best production design (web original film) # 3 Events: 2023-2025
   - best production design, series # 1 Event: 2025
+  - best production design, web original film # 1 Event: 2026
   - best screenplay # 1 Event: 2020
   - best screenplay (adapted) # 1 Event: 2021
   - best screenplay (original) # 2 Events: 2021-2022
@@ -5970,7 +5981,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best sound design (web original film) # 3 Events: 2023-2025
   - best sound design, series # 1 Event: 2025
   - best story (series) # 1 Event: 2023
-  - best story (web original film) # 3 Events: 2023-2025
+  - best story (web original film) # 4 Events: 2023-2026
   - best supporting actor - comedy # 1 Event: 2024
   - best supporting actor - drama # 5 Events: 2020-2024
   - best supporting actor - web original film # 1 Event: 2024
@@ -5981,6 +5992,7 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - 'best supporting actor, series (male): drama' # 1 Event: 2025
   - 'best supporting actor, series: comedy' # 1 Event: 2026
   - 'best supporting actor, series: drama' # 1 Event: 2026
+  - best supporting actor, web original film # 1 Event: 2026
   - best supporting actor, web original film (female) # 1 Event: 2025
   - best supporting actor, web original film (male) # 1 Event: 2025
   - 'best supporting actor: comedy' # 4 Events: 2020-2023
@@ -5990,11 +6002,12 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best supporting actress - web original film # 1 Event: 2024
   - 'best supporting actress, series: comedy' # 1 Event: 2026
   - 'best supporting actress, series: drama' # 1 Event: 2026
+  - best supporting actress, web original film # 1 Event: 2026
   - 'best supporting actress: comedy' # 4 Events: 2020-2023
   - 'best supporting actress: web original film' # 4 Events: 2020-2023
   - best vfx # 2 Events: 2021-2022
   - best vfx (series) # 3 Events: 2023-2025
-  - best web original film # 5 Events: 2020-2023, 2025
+  - best web original film # 6 Events: 2020-2023, 2025-2026
   - breakthrough performance by a newcomer (female), series # 1 Event: 2025
   - breakthrough performance by a newcomer (female), web original film # 1 Event: 2025
   - breakthrough performance by a newcomer (male), series # 1 Event: 2025

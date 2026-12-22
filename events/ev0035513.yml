@@ -7,24 +7,33 @@
     'best actor, series: drama':
       nominee: [tt30263074, tt35674465]
       winner: [tt35674465]
+    best actor, web original film:
+      nominee: [tt28089784]
+      winner: [tt28089784]
     'best actress, series: comedy':
       nominee: [tt37594662]
       winner: [tt37594662]
     'best actress, series: drama':
       nominee: [tt27853283]
       winner: [tt27853283]
+    best actress, web original film:
+      nominee: [tt33538438]
+      winner: [tt33538438]
+    best comedy (series/specials):
+      nominee: [tt31183656]
+      winner: [tt31183656]
     best debut director, series:
       nominee: [tt34683290]
       winner: [tt34683290]
-    best dialogue, series:
-      nominee: [tt30263074]
-      winner: []
-    best director:
-      nominee: [tt30263074]
-      winner: []
     best director - series:
-      nominee: [tt27853283]
+      nominee: [tt27853283, tt30263074]
       winner: [tt27853283]
+    best director - web original film:
+      nominee: [tt28089784]
+      winner: [tt28089784]
+    best nonfiction original, series/special:
+      nominee: [tt30003786]
+      winner: [tt30003786]
     best series:
       nominee: [tt27853283]
       winner: [tt27853283]
@@ -34,36 +43,72 @@
     'best supporting actor, series: drama':
       nominee: [tt9544034]
       winner: [tt9544034]
+    best supporting actor, web original film:
+      nominee: [tt28089784]
+      winner: [tt28089784]
     'best supporting actress, series: comedy':
       nominee: [tt10530900]
       winner: [tt10530900]
     'best supporting actress, series: drama':
       nominee: [tt9398466]
       winner: [tt9398466]
+    best supporting actress, web original film:
+      nominee: [tt38948631, tt6540996]
+      winner: [tt38948631]
   critics choice award:
+    best actor, critics' web original film:
+      nominee: [tt27502523]
+      winner: [tt27502523]
     "best actor, series, critics': drama":
       nominee: [tt27853283]
       winner: [tt27853283]
+    best actress, critics' web original film:
+      nominee: [tt28089784, tt6540996]
+      winner: [tt28089784]
     "best actress, series, critics': drama":
       nominee: [tt40828245]
       winner: [tt40828245]
+    best web original film:
+      nominee: [tt6540996]
+      winner: []
   technical award:
-    best dialogue:
-      nominee: [tt34683290]
+    best cinematography:
+      nominee: [tt6540996]
+      winner: []
+    best costume design:
+      nominee: [tt6540996]
+      winner: [tt6540996]
+    best dialogue, series:
+      nominee: [tt30263074, tt34683290]
       winner: [tt34683290]
     best music album, series:
       nominee: [tt34683290]
       winner: [tt34683290]
+    best music album, web original film:
+      nominee: [tt6540996]
+      winner: [tt6540996]
     best original story, series:
       nominee: [tt30263074]
       winner: [tt30263074]
-    best playback singer - female, series:
+    best playback singer (female), series:
       nominee: [tt39665097]
       winner: [tt39665097]
-    best playback singer - male:
+    best playback singer (female), web original film:
+      nominee: [tt6540996]
+      winner: [tt6540996]
+    best playback singer (male), series:
       nominee: [tt34683290]
       winner: [tt34683290]
+    best production design, web original film:
+      nominee: [tt6540996]
+      winner: [tt6540996]
+    best story (web original film):
+      nominee: [tt29247040]
+      winner: [tt29247040]
   filmfare award:
+    best background score:
+      nominee: [tt6540996]
+      winner: []
     best director (kannada):
       nominee: [tt41567863]
       winner: [tt41567863]
