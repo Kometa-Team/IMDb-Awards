@@ -7,18 +7,74 @@
     best actor - popular:
       nominee: [tt37150304, tt37547395, tt39090300, tt39900945, tt5323298]
       winner: [tt39900945]
+    best actor in a comic role:
+      nominee: [tt1708446]
+      winner: [tt1708446]
+    best actor in a supporting role (drama):
+      nominee: [tt20872936]
+      winner: [tt20872936]
+    best actor/actress in a supporting role (comedy):
+      nominee: [tt1708446]
+      winner: [tt1708446]
     best actress - drama:
       nominee: [tt0278212, tt11867666, tt20872936, tt38195069, tt43706744]
       winner: [tt11867666]
     best actress - popular:
       nominee: [tt37547395, tt3911870, tt39900945, tt5323298, tt7112704]
       winner: [tt37547395]
+    best actress in a comic role:
+      nominee: [tt1708446]
+      winner: [tt1708446]
+    best actress in a supporting role (drama):
+      nominee: [tt20872936]
+      winner: [tt20872936]
+    best anchor - comedy:
+      nominee: [tt32590226]
+      winner: [tt32590226]
+    best director - drama:
+      nominee: [tt43708665]
+      winner: [tt43708665]
+    best director - reality tv:
+      nominee: [tt32590226]
+      winner: [tt32590226]
+    best reality show:
+      nominee: [tt7822166]
+      winner: [tt7822166]
+    best reality show (comedy):
+      nominee: [tt32590226]
+      winner: [tt32590226]
+    best serial - comedy:
+      nominee: [tt1708446]
+      winner: [tt1708446]
     best serial - drama:
       nominee: [tt11867666, tt43708665]
       winner: [tt43708665]
     best serial - popular:
       nominee: [tt39900945]
       winner: [tt39900945]
+  special award:
+    the comic entertainer & celebrity contestant:
+      nominee: [tt32590226]
+      winner: [tt32590226]
+  ott award:
+    'best actor: comedy (ott)':
+      nominee: [tt10530900]
+      winner: [tt10530900]
+    best actress - popular (ott):
+      nominee: [tt33538438]
+      winner: [tt33538438]
+    best actress in an original film:
+      nominee: [tt33538438]
+      winner: [tt33538438]
+    'best actress: comedy (ott)':
+      nominee: [tt10530900]
+      winner: [tt10530900]
+    best original film - ott:
+      nominee: [tt33538438]
+      winner: [tt33538438]
+    best web series - comedy:
+      nominee: [tt10530900]
+      winner: [tt10530900]
 '2025': # https://www.imdb.com/event/ev0001931/2025/1/
   indian television academy award:
     best actor - drama:
