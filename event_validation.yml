@@ -5861,7 +5861,8 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   years: ['2026', '2025', '2024', '2023', '2022', '2021', '2020']
   awards:  # Award Options: Filmfare OTT Awards
   - critics choice award # 7 Events: 2020-2026
-  - filmfare award # 4 Events: 2022, 2024-2026
+  - filmfare award # 3 Events: 2022, 2024-2025
+  - filmfare ott award south # 1 Event: 2026
   - popular award # 7 Events: 2020-2026
   - short film award # 1 Event: 2023
   - technical award # 7 Events: 2020-2026
@@ -5909,9 +5910,9 @@ ev0035513: # Filmfare OTT Awards (https://www.imdb.com/event/ev0035513)
   - best art direction # 1 Event: 2020
   - best background music # 3 Events: 2020-2022
   - best background music (series) # 2 Events: 2023-2024
-  - best background music (web original film) # 3 Events: 2023-2025
+  - best background music (web original film) # 4 Events: 2023-2026
   - best background music, series # 1 Event: 2025
-  - best background score # 1 Event: 2026
+  - best background score # No Events Found
   - best cinematographer # 1 Event: 2024
   - best cinematographer (series) # 2 Events: 2023-2024
   - best cinematographer (web original film) # 3 Events: 2023-2025
