@@ -5,7 +5,7 @@
       nominee: [tt31183656]
       winner: [tt31183656]
     'best actor, series: drama':
-      nominee: [tt30263074, tt35674465]
+      nominee: [tt16997004, tt28102595, tt30263074, tt34683290, tt35674465, tt39665097, tt9544034]
       winner: [tt35674465]
     best actor, web original film:
       nominee: [tt28089784]
@@ -14,7 +14,7 @@
       nominee: [tt37594662]
       winner: [tt37594662]
     'best actress, series: drama':
-      nominee: [tt27853283]
+      nominee: [tt14420552, tt27853283, tt31844233, tt38990492, tt39665097, tt9398466]
       winner: [tt27853283]
     best actress, web original film:
       nominee: [tt33538438]
@@ -22,11 +22,26 @@
     best comedy (series/specials):
       nominee: [tt31183656]
       winner: [tt31183656]
+    best debut actor, series:
+      nominee: [tt28077038]
+      winner: [tt28077038]
+    best debut actor, web original film:
+      nominee: [tt38948631]
+      winner: [tt38948631]
+    best debut actress, series:
+      nominee: [tt39665097]
+      winner: [tt39665097]
+    best debut actress, web original film:
+      nominee: [tt33538438]
+      winner: [tt33538438]
     best debut director, series:
       nominee: [tt34683290]
       winner: [tt34683290]
+    best debut director, web original film:
+      nominee: [tt23988936]
+      winner: [tt23988936]
     best director - series:
-      nominee: [tt27853283, tt30263074]
+      nominee: [tt27853283, tt28102595, tt30263074, tt34683290, tt35674465, tt35870921, tt9544034]
       winner: [tt27853283]
     best director - web original film:
       nominee: [tt28089784]
@@ -35,7 +50,7 @@
       nominee: [tt30003786]
       winner: [tt30003786]
     best series:
-      nominee: [tt27853283]
+      nominee: [tt27853283, tt28102595, tt34683290, tt35674465, tt35870921, tt38236377, tt39665097]
       winner: [tt27853283]
     best supporting actor - drama:
       nominee: [tt35665851]
@@ -44,13 +59,13 @@
       nominee: [tt34683290]
       winner: [tt34683290]
     'best supporting actor, series: drama':
-      nominee: [tt9544034]
+      nominee: [tt34683290, tt9544034]
       winner: [tt9544034]
     best supporting actor, web original film:
       nominee: [tt28089784]
       winner: [tt28089784]
     'best supporting actress, series: comedy':
-      nominee: [tt10530900]
+      nominee: [tt10530900, tt34683290]
       winner: [tt10530900]
     'best supporting actress, series: drama':
       nominee: [tt9398466]
@@ -78,6 +93,18 @@
     best background music (web original film):
       nominee: [tt6540996]
       winner: []
+    best background music, series:
+      nominee: [tt27853283]
+      winner: [tt27853283]
+    best background music, web original film:
+      nominee: [tt28089784]
+      winner: [tt28089784]
+    best cinematographer, series:
+      nominee: [tt27853283]
+      winner: [tt27853283]
+    best cinematographer, web original film:
+      nominee: [tt28089784]
+      winner: [tt28089784]
     best cinematography:
       nominee: [tt6540996]
       winner: []
@@ -87,12 +114,21 @@
     best dialogue, series:
       nominee: [tt30263074, tt34683290]
       winner: [tt34683290]
+    best editing, series:
+      nominee: [tt27853283]
+      winner: [tt27853283]
+    best editing, web original film:
+      nominee: [tt28089784]
+      winner: [tt28089784]
     best music album, series:
       nominee: [tt34683290]
       winner: [tt34683290]
     best music album, web original film:
       nominee: [tt6540996]
       winner: [tt6540996]
+    best original screenplay (web original film):
+      nominee: [tt28089784]
+      winner: [tt28089784]
     best original story, series:
       nominee: [tt30263074]
       winner: [tt30263074]
@@ -105,9 +141,12 @@
     best playback singer (male), series:
       nominee: [tt34683290]
       winner: [tt34683290]
+    best production design (series):
+      nominee: [tt35674465]
+      winner: []
     best production design, web original film:
-      nominee: [tt6540996]
-      winner: [tt6540996]
+      nominee: [tt28089784, tt6540996]
+      winner: [tt28089784]
     best story (web original film):
       nominee: [tt29247040]
       winner: [tt29247040]
