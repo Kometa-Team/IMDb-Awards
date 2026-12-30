@@ -2,8 +2,8 @@
 '2026':  # https://www.imdb.com/event/ev0035513/2026/1/
   popular award:
     'best actor, series: comedy':
-      nominee: [tt31183656]
-      winner: [tt31183656]
+      nominee: [tt10530900, tt28077038, tt31183656, tt34773311, tt37062070, tt40856520]
+      winner: [tt31183656, tt40856520]
     'best actor, series: drama':
       nominee: [tt16997004, tt28102595, tt30263074, tt34683290, tt35674465, tt39665097, tt9544034]
       winner: [tt35674465]
@@ -11,7 +11,7 @@
       nominee: [tt28089784]
       winner: [tt28089784]
     'best actress, series: comedy':
-      nominee: [tt37594662]
+      nominee: [tt10530900, tt34773311, tt37594662, tt40856520]
       winner: [tt37594662]
     'best actress, series: drama':
       nominee: [tt14420552, tt27853283, tt31844233, tt38990492, tt39665097, tt9398466]
@@ -19,9 +19,6 @@
     best actress, web original film:
       nominee: [tt33538438]
       winner: [tt33538438]
-    best comedy (series/specials):
-      nominee: [tt31183656]
-      winner: [tt31183656]
     best debut actor, series:
       nominee: [tt28077038]
       winner: [tt28077038]
@@ -52,11 +49,14 @@
     best series:
       nominee: [tt27853283, tt28102595, tt34683290, tt35674465, tt35870921, tt38236377, tt39665097]
       winner: [tt27853283]
+    best series (comedy):
+      nominee: [tt10530900, tt28077038, tt31183656, tt34773311, tt37062070, tt40856520]
+      winner: [tt31183656]
     best supporting actor - drama:
       nominee: [tt35665851]
       winner: []
     'best supporting actor, series: comedy':
-      nominee: [tt34683290]
+      nominee: [tt31183656, tt34683290, tt34773311, tt40856520]
       winner: [tt34683290]
     'best supporting actor, series: drama':
       nominee: [tt34683290, tt9544034]
@@ -65,7 +65,7 @@
       nominee: [tt28089784]
       winner: [tt28089784]
     'best supporting actress, series: comedy':
-      nominee: [tt10530900, tt34683290]
+      nominee: [tt10530900, tt31183656, tt34683290, tt37062070]
       winner: [tt10530900]
     'best supporting actress, series: drama':
       nominee: [tt9398466]
@@ -129,9 +129,6 @@
     best original screenplay (web original film):
       nominee: [tt28089784]
       winner: [tt28089784]
-    best original story, series:
-      nominee: [tt30263074]
-      winner: [tt30263074]
     best playback singer (female), series:
       nominee: [tt39665097]
       winner: [tt39665097]
@@ -147,9 +144,18 @@
     best production design, web original film:
       nominee: [tt28089784, tt6540996]
       winner: [tt28089784]
+    best screenplay, series (adapted):
+      nominee: [tt35674465]
+      winner: [tt35674465]
+    best screenplay, series (original):
+      nominee: [tt27853283, tt34773311]
+      winner: [tt27853283]
     best story (web original film):
       nominee: [tt29247040]
       winner: [tt29247040]
+    best story, series:
+      nominee: [tt30263074, tt34773311]
+      winner: [tt30263074]
   filmfare ott award south:
     best director (kannada):
       nominee: [tt41567863]
