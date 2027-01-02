@@ -3,7 +3,7 @@
   popular award:
     'best actor, series: comedy':
       nominee: [tt10530900, tt28077038, tt31183656, tt34773311, tt37062070, tt40856520]
-      winner: [tt31183656, tt40856520]
+      winner: [tt31183656]
     'best actor, series: drama':
       nominee: [tt16997004, tt28102595, tt30263074, tt34683290, tt35674465, tt39665097, tt9544034]
       winner: [tt35674465]

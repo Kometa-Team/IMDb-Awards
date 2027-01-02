@@ -57,9 +57,18 @@
       nominee: [tt32590226]
       winner: [tt32590226]
   ott award:
+    best actor - drama (ott):
+      nominee: [tt35674465]
+      winner: [tt35674465]
+    best actor - popular (ott):
+      nominee: [tt36643714]
+      winner: [tt36643714]
     'best actor: comedy (ott)':
       nominee: [tt10530900]
       winner: [tt10530900]
+    best actress - drama (ott):
+      nominee: [tt39665097]
+      winner: [tt39665097]
     best actress - popular (ott):
       nominee: [tt33538438]
       winner: [tt33538438]
@@ -69,12 +78,21 @@
     'best actress: comedy (ott)':
       nominee: [tt10530900]
       winner: [tt10530900]
+    best director - drama (ott):
+      nominee: [tt36643714]
+      winner: [tt36643714]
     best original film - ott:
       nominee: [tt33538438]
       winner: [tt33538438]
     best web series - comedy:
       nominee: [tt10530900]
       winner: [tt10530900]
+    best web series - drama:
+      nominee: [tt36643714]
+      winner: [tt36643714]
+    best web series - popular:
+      nominee: [tt28077038]
+      winner: [tt28077038]
 '2025': # https://www.imdb.com/event/ev0001931/2025/1/
   indian television academy award:
     best actor - drama:
